@@ -3,7 +3,7 @@
   "productName": "opensolryn",
   "version": "0.1.0",
   "description": "Barre des taches flottante en verre et widgets de bureau pour Windows (projet libre et independant)",
-  "author": "rc9b8hcntp-svg",
+  "author": "Claude",
   "license": "MIT",
   "main": "src/main/main.js",
   "scripts": {
